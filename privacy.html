@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RaRaRa — Privacy Policy</title>
+<meta name="description" content="RaRaRa privacy policy: no data collected, no sharing, no selling. Only the owner's own accounts are used.">
+<style>
+  :root{--bg:#0b0f16;--ink:#eef3fa;--mute:#8f9cb3;--line:#1d2534;--mint:#7ee0bd}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:64px 24px 96px}
+  .mark{font-size:13px;letter-spacing:.32em;color:var(--mute);text-transform:uppercase}
+  h1{font-size:36px;line-height:1.15;margin:16px 0 8px;letter-spacing:-.02em}
+  .sub{color:var(--mute);font-size:14px;margin:0 0 36px}
+  h2{font-size:19px;margin:38px 0 10px}
+  p{color:var(--mute);margin:0 0 14px}
+  ul{color:var(--mute);padding-left:20px;margin:0 0 14px}
+  li{margin:0 0 7px}
+  a{color:var(--mint);text-decoration:none;border-bottom:1px solid rgba(126,224,189,.3)}
+  a:hover{border-bottom-color:var(--mint)}
+  .card{border:1px solid var(--line);border-radius:12px;padding:18px 20px;background:#0e141d;margin:18px 0}
+  .card p{margin:0}
+  footer{border-top:1px solid var(--line);margin-top:52px;padding-top:22px;font-size:13.5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="mark">RaRaRa</div>
+  <h1>Privacy Policy</h1>
+  <p class="sub">Last updated: 8 December 2026</p>
+
+  <div class="card">
+    <p><strong>The whole policy in one sentence:</strong> RaRaRa collects nothing about anyone,
+    stores only the access my own accounts grant it on my own computer, and never sells, shares or
+    transfers anything to a third party.</p>
+  </div>
+
+  <h2>1. What RaRaRa is</h2>
+  <p>RaRaRa is a personal, locally run publishing tool used by its owner to prepare and upload the
+  owner's own videos and posts to the owner's own accounts. It is not offered to the public, has no
+  user registration, and processes no visitors' data.</p>
+
+  <h2>2. Information RaRaRa does not collect</h2>
+  <ul>
+    <li>No names, emails, addresses or phone numbers of any visitor or third party.</li>
+    <li>No analytics, tracking pixels, advertising identifiers, cookies or fingerprinting.</li>
+    <li>No browsing history, location data, contacts or device identifiers.</li>
+    <li>No content belonging to anyone other than the owner.</li>
+  </ul>
+
+  <h2>3. Information stored, and where</h2>
+  <p>When the owner connects a Google/YouTube account, Google returns an access token and a refresh
+  token. These are stored <strong>only in a local file on the owner's own computer</strong>. They are
+  used for one purpose: to call the YouTube Data API to upload the owner's own video and to read
+  back the resulting video URL. Nothing else is read from the account, and the tokens are never
+  transmitted to any server other than Google's own API endpoints.</p>
+  <p>The owner's own drafts, captions and video files stay on the same computer. There is no RaRaRa
+  server, no database in the cloud, and no backup of this data anywhere else.</p>
+
+  <h2>4. How Google user data is used</h2>
+  <p>RaRaRa's use of information received from Google APIs adheres to the
+  <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google
+  API Services User Data Policy</a>, including the <strong>Limited Use</strong> requirements.</p>
+  <ul>
+    <li><strong>Scope requested:</strong> <code>youtube.upload</code> (to upload videos the owner
+    created) and <code>youtube.readonly</code> (to read back the channel name and the URL of the
+    uploaded video so it can be recorded).</li>
+    <li><strong>Purpose:</strong> uploading the owner's own content to the owner's own channel.</li>
+    <li><strong>No secondary use:</strong> the data is not used for advertising, profiling,
+    analytics, model training, or any purpose other than publishing the owner's video.</li>
+    <li><strong>No transfer:</strong> Google user data is not sold, rented, traded, or transferred
+    to any third party, and is not used to determine creditworthiness or for lending purposes.</li>
+    <li><strong>No human reading:</strong> no person other than the owner ever accesses this data,
+    because it never leaves the owner's computer.</li>
+  </ul>
+
+  <h2>5. YouTube API Services</h2>
+  <p>RaRaRa uses <strong>YouTube API Services</strong>. By using RaRaRa, the owner agrees to the
+  <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube Terms of Service</a> and
+  acknowledges the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy
+  Policy</a>. Uploaded videos are subject to YouTube's own terms and policies, which apply to the
+  content itself independently of RaRaRa.</p>
+
+  <h2>6. Retention and deletion</h2>
+  <p>Access tokens are kept until the owner disconnects the account. Deletion is immediate and
+  complete, and can be done in either of two ways:</p>
+  <ul>
+    <li>In RaRaRa: press <em>Disconnect</em> on the account, which deletes the local token file.</li>
+    <li>In Google: visit
+      <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>,
+      select RaRaRa and choose <em>Remove access</em>. This revokes the grant at Google's side; the
+      local file then becomes useless and can be deleted.</li>
+  </ul>
+  <p>Videos already uploaded belong to the owner's YouTube channel and are managed there, not by
+  RaRaRa.</p>
+
+  <h2>7. Children</h2>
+  <p>RaRaRa is not directed at children and is not used by anyone other than its owner.</p>
+
+  <h2>8. Security</h2>
+  <p>Token files are stored with owner-only file permissions on the owner's computer, which is
+  protected by the operating system account password. Tokens are transmitted only over HTTPS to
+  Google's OAuth and API endpoints.</p>
+
+  <h2>9. Changes</h2>
+  <p>If this policy changes, the date at the top changes with it. Because RaRaRa has no users other
+  than its owner, there is no mailing list to notify; the current version is always this page.</p>
+
+  <h2>10. Contact</h2>
+  <p>Questions about this policy:
+  <a href="https://github.com/Rabia-I/rarara-site/issues" rel="noopener">open an issue here</a>.</p>
+
+  <footer>
+    <p style="margin:0 0 6px"><a href="index.html">Back to RaRaRa</a></p>
+    <p style="margin:0">RaRaRa · a personal tool, not a public service.</p>
+  </footer>
+</div>
+</body>
+</html>
